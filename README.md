@@ -12,6 +12,27 @@ JSON o CSV.
 > **Uso exclusivo en redes propias o con autorización expresa.** Consulta
 > [ETHICS.md](ETHICS.md) antes de utilizar la herramienta.
 
+## ¿Por qué hice este proyecto?
+Este proyecto nació como parte de mi formación en ciberseguridad defensiva y redes. Quería entender de primera mano cómo opera el protocolo TCP a bajo nivel y cómo las aplicaciones interactúan con el sistema operativo mediante **sockets**. 
+Además, construir este escáner desde cero me permitió superar el reto de la lentitud inicial implementando concurrencia (`ThreadPoolExecutor`), logrando pasar de un escaneo secuencial tardado a un análisis de puertos eficiente y rápido.
+
+## ¿Cómo funciona?
+El script está estructurado de forma modular en `src/scanner.py` y opera bajo las siguientes fases:
+1. **Resolución DNS y Argumentos:** Utiliza `argparse` para capturar la IP/dominio y el rango de puertos, resolviendo el objetivo a través de `getaddrinfo`.
+2. **Escaneo TCP No Bloqueante:** Emplea sockets en modo no bloqueante combinados con `select()` y `SO_ERROR` para verificar el estado de los puertos (abierto, cerrado o filtrado) de manera robusta tanto en Linux como en Windows.
+3. **Concurrencia con Hilos:** Divide el rango de puertos en un pool de hilos (`ThreadPoolExecutor`) configurable con el parámetro `-T`, lo que reduce drásticamente el tiempo total de ejecución.
+4. **Banner Grabbing:** Si un puerto está abierto, intenta establecer una breve lectura de banner con un timeout controlado para identificar el servicio que corre detrás.
+5. **Exportación de Datos:** Permite volcar los resultados estructurados a un archivo `.json` o `.csv` para auditorías o respaldos.
+
+## Demo / Capturas
+*(Espacio reservado para el GIF de demostración del escaneo en paralelo)*
+
+> **Demostración en ejecución:**
+> ```bash
+> python src/scanner.py -t 127.0.0.1 -p 1-1024 -T 100 --output reporte.json
+> ```
+> ![Demo del Escáner](./docs/demo.gif)
+
 ## Características
 
 - Escaneo TCP `connect` concurrente mediante un pool de hilos.
