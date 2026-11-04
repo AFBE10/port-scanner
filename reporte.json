@@ -1,0 +1,725 @@
+{
+  "target": {
+    "host": "127.0.0.1",
+    "address": "127.0.0.1"
+  },
+  "scan": {
+    "started_at": "2026-11-04T18:37:03+00:00",
+    "finished_at": "2026-11-04T18:37:04+00:00",
+    "duration_seconds": 1.025,
+    "ports_requested": 100,
+    "ports_scanned": 100,
+    "threads": 100,
+    "connect_timeout_seconds": 1.0,
+    "banner_grabbing": false,
+    "interrupted": false
+  },
+  "summary": {
+    "open": 0,
+    "closed": 0,
+    "filtered": 100,
+    "open_ports": []
+  },
+  "results": [
+    {
+      "port": 1,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 2,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 3,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 4,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 5,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 6,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 7,
+      "state": "filtrado",
+      "service": "echo",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 8,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 9,
+      "state": "filtrado",
+      "service": "discard",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 10,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 11,
+      "state": "filtrado",
+      "service": "systat",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 12,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 13,
+      "state": "filtrado",
+      "service": "daytime",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 14,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 15,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 16,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 17,
+      "state": "filtrado",
+      "service": "qotd",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 18,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 19,
+      "state": "filtrado",
+      "service": "chargen",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 20,
+      "state": "filtrado",
+      "service": "ftp-data",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 21,
+      "state": "filtrado",
+      "service": "ftp",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 22,
+      "state": "filtrado",
+      "service": "ssh",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 23,
+      "state": "filtrado",
+      "service": "telnet",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 24,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 25,
+      "state": "filtrado",
+      "service": "smtp",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 26,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 27,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 28,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 29,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 30,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 31,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 32,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 33,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 34,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 35,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 36,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 37,
+      "state": "filtrado",
+      "service": "time",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 38,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 39,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 40,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 41,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 42,
+      "state": "filtrado",
+      "service": "nameserver",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 43,
+      "state": "filtrado",
+      "service": "nicname",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 44,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 45,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 46,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 47,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 48,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 49,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 50,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 51,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 52,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 53,
+      "state": "filtrado",
+      "service": "domain",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 54,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 55,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 56,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 57,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 58,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 59,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 60,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 61,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 62,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 63,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 64,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 65,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 66,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 67,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 68,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 69,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 70,
+      "state": "filtrado",
+      "service": "gopher",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 71,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 72,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 73,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 74,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 75,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 76,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 77,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 78,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 79,
+      "state": "filtrado",
+      "service": "finger",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 80,
+      "state": "filtrado",
+      "service": "http",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 81,
+      "state": "filtrado",
+      "service": "hosts2-ns",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 82,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 83,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 84,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 85,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 86,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 87,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 88,
+      "state": "filtrado",
+      "service": "kerberos",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 89,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 90,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 91,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 92,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 93,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 94,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 95,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 96,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 97,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 98,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 99,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    },
+    {
+      "port": 100,
+      "state": "filtrado",
+      "service": "-",
+      "banner": "",
+      "detail": "sin respuesta (timeout)"
+    }
+  ]
+}
